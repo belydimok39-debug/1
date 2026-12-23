@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "minerbot",
+  "version": "${version}",
+  "name": "MinerBot",
+  "description": "Mining helper for single-player and worlds where automation is permitted.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.minerbot.MinerBotClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
